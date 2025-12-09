@@ -1,6 +1,6 @@
 # Week 4 Flutter Exercises
 
-This repository contains all exercises for **Week 4** of Flutter development, including ListView, GridView, SharedPreferences, asynchronous programming, and isolate exercises.
+Hãy Vào image_test_app để xem ảnh demo app
 
 ---
 
